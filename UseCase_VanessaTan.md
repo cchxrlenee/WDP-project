@@ -2,26 +2,26 @@
 
 ## Actors
 
-- **PWID User:** owns the consent settings and decides who supports them and what they can see or get.
-- **Trusted Supporter:** a parent, caregiver or friend (for example Jane Doe, Mother) who sees or gets only what the PWID allows.
-- **System:** validates input, saves consent records, sends invites and notifications.
+- **PWID User:** owns the consent settings and decides who supports them and what they can see or get
+- **Trusted Supporter:** a parent, caregiver or friend (for example Jane Doe, Mother) who sees or gets only what the PWID allows
+- **System:** validates input, saves consent records, sends invites and notifications
 
 ## Assumptions
 
-- The Supporter page lists each supporter by name and relationship, and each one expands to show access options.
-- Four access options, all **off by default**: View my alerts, Get my help requests, View my scam reports, Get emergency notifications.
-- Each supporter card has Pause supporter and Remove supporter buttons.
+- The Supporter page lists each supporter by name and relationship, and each one expands to show access options
+- Four access options, all **off by default**: View my alerts, Get my help requests, View my scam reports, Get emergency notifications
+- Each supporter card has Pause supporter and Remove supporter buttons
 - A Privacy panel on the Supporter page says "Supporters cannot read your private messages. You choose what to share."
-- A supporter needs an account to accept an invite. [CONFIRM]
-- Supporter statuses: Pending, Active, Paused, Declined, Removed. [CONFIRM]
-- Invites expire after 7 days. [CONFIRM]
+- A supporter needs an account to accept an invite
+- Supporter statuses: Pending, Active, Paused, Declined, Removed
+- Invites expire after 7 days
 
 ---
 
 # Use Case 1: Invite & Accept a Supporter
 
 ## Goal
-Allow a PWID user to invite a trusted supporter, choose what they can see or get, and have the supporter accept.
+Allow a PWID user to invite a trusted supporter, choose what they can see or get, and have the supporter accept
 
 ## Primary Actor
 PWID User
@@ -31,13 +31,13 @@ Trusted Supporter, System
 
 ## Preconditions
 
-- User is logged in.
-- User can open the Supporter page.
+- User is logged in
+- User can open the Supporter page
 
 ## Main Flow
 
-1. User selects Supporter in the menu.
-2. System displays the Supporter page ("People you trust to help you") with the list of supporters and the Privacy panel.
+1. User selects Supporter in the menu
+2. System displays the Supporter page ("People you trust to help you") with the list of supporters and the Privacy panel
 3. User selects Add a supporter.
 4. User enters the supporter's name, relationship and contact details. [CONFIRM fields]
 5. System validates the details.
